@@ -1,0 +1,1 @@
+[![Support Server](https://img.shields.io/discord/964855097974743040.svg?color=7289da&label=ADB&logo=discord&style=flat-square)](https://discord.gg/ZDvUCwpS8Q)
