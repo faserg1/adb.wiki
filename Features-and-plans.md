@@ -1,6 +1,8 @@
 # API support
 
-## Channels
+## Channel
+
+<details><summary>HTTP API</summary><p>
 
 * [x] Get Channel
 * [ ] Modify Channel
@@ -42,8 +44,14 @@
 * [ ] List Public Archived Threads
 * [ ] List Private Archived Threads
 * [ ] List Joined Private Archived Threads
+</p></details>
+
+<details><summary>Gateway Events</summary><p>
+</p></details>
 
 ## Guild
+
+<details><summary>HTTP API</summary><p>
 
 * [ ] Create Guild
 * [ ] Get Guild
@@ -89,13 +97,20 @@
 * [ ] Modify Current User Voice State
 * [ ] Modify User Voice State
 
+</p></details>
+
+<details><summary>Gateway Events</summary><p>
+</p></details>
+
 ## Interaction
+
+<details><summary>HTTP API</summary><p>
+</p></details>
+
+<details><summary>Gateway Events</summary><p>
+</p></details>
 
 ## User
 
-# Gateway (Events)
-
-## Channel
-
-## Guild
-
+<details><summary>HTTP API</summary><p>
+</p></details>
